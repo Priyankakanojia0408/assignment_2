@@ -1,0 +1,31 @@
+h1 {
+    color: rgb(210, 17, 17);
+    font-size: 100px;
+    font-weight: 200;
+    font-style: italic;
+    font-family: cursive;
+    background-color: lightgoldenrodyellow;
+}
+p {
+    color: brown;
+    font-size: 27;
+    font-weight: 100;
+    font-style: italic;
+    font-family: cursive;
+}
+h3 {
+    color: green;
+    font-size: larger;
+    font-weight: 2;
+    font-style: italic;
+    font-family: cursive;
+}
+body {
+    text-align: center;
+    font-size: 25px;
+    }
+ul , ol {
+    list-style-position: inside;  /* move blellet{number text inside area */
+    text-align: center;
+    padding: 0%;                   /* remove extra let space */
+}
